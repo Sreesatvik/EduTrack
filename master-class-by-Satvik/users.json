@@ -1,0 +1,54 @@
+{
+    "santhi": {
+        "password": "1234",
+        "role": "student",
+        "submissions": [
+            {
+                "quiz_title": "math",
+                "student_answer": "6",
+                "correct_answer": "4",
+                "is_correct": false
+            },
+            {
+                "quiz_title": "math",
+                "student_answer": "4",
+                "correct_answer": "4",
+                "is_correct": true
+            }
+        ],
+        "study_resources": [],
+        "quizzes": []
+    },
+    "satvik": {
+        "password": "12345",
+        "role": "teacher",
+        "study_resources": [
+            {
+                "title": "python",
+                "type": "Link",
+                "content": "https://www.netflix.com/browse"
+            }
+        ],
+        "quizzes": [
+            {
+                "title": "math",
+                "question": "2+2",
+                "answer": "4",
+                "quiz_id": "math-satvik",
+                "teacher_username": "satvik"
+            }
+        ],
+        "submissions": [
+            {
+                "student_username": "santhi",
+                "assignment_title": "math",
+                "submission_content": "6"
+            },
+            {
+                "student_username": "santhi",
+                "assignment_title": "math",
+                "submission_content": "4"
+            }
+        ]
+    }
+}
